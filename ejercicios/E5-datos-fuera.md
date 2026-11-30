@@ -1,0 +1,33 @@
+# E5 · Datos fuera de tu equipo (30 minutos)
+
+Las tareas de tu ordenador se paran cuando lo apagas. En la nube, un proceso descarga los datos cada mañana, guarda el historial y publica una página. Esta carpeta ya trae ese proceso: `config.json` dice qué datos; `scripts/actualizar.py` los descarga y genera `web/index.html`; `.github/workflows/actualizar.yml` lo ejecuta cada día en GitHub.
+
+## Nivel A · Sin GitHub
+
+1. Ve la página tal como viene: abre `web/index.html` con tu navegador (doble clic).
+2. Pide a tu agente:
+
+   > Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [los datos de E3 o una tabla del INE de mi interés], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.
+
+3. **Publicar (opcional):** en https://app.netlify.com/drop arrastra la carpeta `web`. Te da una dirección que puedes abrir desde el móvil.
+
+## Nivel B · Con GitHub, desde el navegador
+
+1. En el repositorio del curso, pulsa **Use this template › Create a new repository**. Ponle nombre y déjalo **público**.
+2. En tu copia, abre `config.json`, pulsa el lápiz (Edit), cambia `titulo` y, si quieres, la fuente. Pulsa **Commit changes**.
+3. Ve a la pestaña **Actions › Actualizar datos › Run workflow**. En un minuto verás un nuevo cambio en `datos/` con los datos de hoy.
+4. A partir de mañana se ejecutará solo cada día a las 8:00 (hora peninsular en invierno). En la pestaña **Commits** verás el historial: cada cambio en los datos queda guardado.
+5. **Publicar (opcional):** en Netlify, «Add new site › Import an existing project» y elige tu repositorio. El archivo `netlify.toml` ya le dice que publique la carpeta `web`.
+
+## Nivel C · Vuela
+
+> **Objetivo:** cada día a las 8:00, descarga [datos] y añádelos al panel.
+> **Repositorio:** adapta config.json y scripts/actualizar.py; no cambies el workflow salvo el horario.
+> **Web:** añade a la página [un gráfico de líneas / una tabla comparativa].
+> **Publica:** explícame paso a paso cómo conectarlo con Netlify. No subas nada sin mi permiso.
+
+## Evidencia
+
+En `portfolio/`: la tabla (`datos/*.csv`) y el enlace a tu página o a tu repositorio.
+
+Recuerda: repositorio público = datos públicos.

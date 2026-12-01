@@ -39,13 +39,15 @@ Copia, cambia lo que va entre [corchetes] y pega en tu agente.
 
 ## E2 · Preguntas por perfil
 
-> ¿Qué ayudas para pymes de la Comunitat Valenciana están abiertas ahora? Dame plazo y enlace.
+Nombra siempre el servidor. Si tu agente usa la web o `curl` en su lugar, no lo tiene cargado: en Codex, refresca o abre una conversación nueva y comprueba con `/mcp`.
 
-> ¿Qué licitaciones de obra se han publicado hoy en la provincia de Alicante? Si no hay, revisa más páginas hacia atrás.
+> Usa el servidor subvenciones: ¿qué ayudas para pymes de la Comunitat Valenciana están abiertas ahora? Dame plazo y enlace.
 
-> ¿Qué dice el texto vigente del Estatuto de los Trabajadores sobre el periodo de prueba? Cita el artículo y el enlace.
+> Usa el servidor licitaciones: ¿qué licitaciones de obra se han publicado hoy en la provincia de Alicante? Si no hay, revisa más páginas hacia atrás.
 
-> ¿Cuál es la deuda viva del Ayuntamiento de [Elche] y cuánto tarda en pagar a sus proveedores?
+> Usa el servidor boe: ¿qué dice el texto vigente del Estatuto de los Trabajadores sobre el periodo de prueba? Cita el artículo y el enlace.
+
+> Usa el servidor ayuntamientos: ¿cuál es la deuda viva del Ayuntamiento de [Elche] y cuánto tarda en pagar a sus proveedores?
 
 ## E3 · Tu propio MCP
 

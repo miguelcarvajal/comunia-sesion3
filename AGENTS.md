@@ -54,7 +54,13 @@ Remotos, sin autenticación, del proyecto independiente reforma-digital.es:
 | ayuntamientos | https://reforma-digital.es/mcp/municipios |
 | ine | https://reforma-digital.es/mcp/ine |
 
-Claude Code los lee de `.mcp.json` y VS Code de `.vscode/mcp.json`: al abrir la carpeta pedirán aprobarlos. En otros agentes, añádelos por URL con el mecanismo propio de cada uno (si no sabes cuál es, consulta tu documentación o pregunta). Si la persona quiere otro servidor del catálogo (https://reforma-digital.es/developers/mcp), sigue el mismo patrón de URL.
+Claude Code los lee de `.mcp.json` y VS Code de `.vscode/mcp.json`: al abrir la carpeta pedirán aprobarlos. En otros agentes, añádelos por URL con el mecanismo propio de cada uno (si no sabes cuál es, consulta tu documentación o pregunta).
+
+**Muy importante:**
+
+- Usa los servidores MCP **como herramientas**. Si un servidor no aparece entre tus herramientas, **no lo imites** con `curl`, scripts o peticiones manuales, y **no busques en la web en su lugar**. Di que no lo ves y explica cómo cargarlo.
+- Muchos agentes cargan los servidores al empezar la conversación. **En Codex**, después de registrar un servidor hay que refrescar o abrir una conversación nueva; en `/mcp` debe aparecer como «Habilitado» («Autenticación no admitida» es normal: estos servidores no piden clave).
+- Elige el servidor que corresponde a la pregunta: ayudas y convocatorias, `subvenciones`; leyes y normas, `boe`; contratos públicos, `licitaciones`; empresas, `borme`; cuentas municipales, `ayuntamientos`; estadísticas, `ine`. Si la persona quiere otro servidor del catálogo (https://reforma-digital.es/developers/mcp), sigue el mismo patrón de URL.
 
 ## API del INE
 

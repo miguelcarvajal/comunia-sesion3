@@ -13,6 +13,8 @@ En la sesión 2 viste que TickTick se conecta pegando una URL: es un servidor MC
 | Cuentas de cada ayuntamiento | ayuntamientos | https://reforma-digital.es/mcp/municipios |
 | Estadísticas oficiales | ine | https://reforma-digital.es/mcp/ine |
 
+**Elige el servidor según la pregunta.** Si preguntas por ayudas al servidor `boe`, no encontrará convocatorias: eso está en `subvenciones`.
+
 Hay más en el catálogo: https://reforma-digital.es/developers/mcp. Es un proyecto independiente y experimental: comprueba siempre la fuente que te devuelve.
 
 ## Nivel A · Sigue
@@ -22,11 +24,13 @@ Hay más en el catálogo: https://reforma-digital.es/developers/mcp. Es un proye
    - En esta carpeta (Claude Code, VS Code): ya están configurados; solo apruébalos.
    - En la web de Claude: Ajustes › Conectores › Añadir conector personalizado › pega la URL, sin autenticación.
    - En ChatGPT: hace falta activar el modo desarrollador.
-   - En otro agente: pídele «Añade el servidor MCP remoto [nombre] con la URL [URL]».
-3. **Pregunta** según tu perfil, por ejemplo:
-   - Gestión: «¿Qué ayudas para pymes de la Comunitat Valenciana están abiertas ahora? Dame plazo y enlace.»
-   - Obra: «¿Qué licitaciones de obra se han publicado hoy en la provincia de Alicante?»
-   - RR. HH.: «¿Qué dice el texto vigente del Estatuto de los Trabajadores sobre el periodo de prueba? Cita el artículo.»
+   - En **Codex**: pídele «Registra el servidor MCP remoto [nombre] con la URL [URL]». Después **refresca Codex o abre una conversación nueva** y escribe `/mcp`: el servidor debe salir como «Habilitado» («Autenticación no admitida» es normal).
+   - En otro agente: pídele «Añade el servidor MCP remoto [nombre] con la URL [URL]» y, si no lo ve enseguida, abre una conversación nueva.
+   - **Si el agente se pone a usar la web o `curl`**, es que no tiene cargado el servidor: detenlo y vuelve al paso anterior.
+3. **Pregunta** nombrando el servidor, para que el agente use su herramienta («Usa el servidor subvenciones…»). Por ejemplo:
+   - Gestión: «Usa el servidor subvenciones: ¿qué ayudas para pymes de la Comunitat Valenciana están abiertas ahora? Dame plazo y enlace.»
+   - Obra: «Usa el servidor licitaciones: ¿qué licitaciones de obra se han publicado hoy en la provincia de Alicante?»
+   - RR. HH.: «Usa el servidor boe: ¿qué dice el texto vigente del Estatuto de los Trabajadores sobre el periodo de prueba? Cita el artículo.»
 4. **Abre el enlace de la fuente** que te devuelve y comprueba que dice lo mismo.
 
 Aviso: licitaciones solo lee lo publicado en las últimas horas. Si no sale nada, pide «revisa más páginas hacia atrás».

@@ -81,6 +81,10 @@ Ahora cambia `"horizonte_dias": 7` por `30` en `mcp-propio/config.json`, guarda 
 
 > Envía a esta dirección [tu URL de webhook.site] un mensaje en formato JSON con tres campos: nombre, curso ("COMUNIA") y mensaje ("hola desde mi agente"). Usa una petición POST. Enséñame la orden que usas.
 
+## E4 · Vigilante (nivel C)
+
+> Lee scripts/vigilante.py y explícame en tres líneas qué hace. Después ejecútalo con mi dirección de webhook.site [pega tu URL], comprobando cada 10 segundos y 12 veces.
+
 ## E5 · Panel
 
 > Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [una tabla del INE de mi interés; usa el servidor MCP ine para encontrarla], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.

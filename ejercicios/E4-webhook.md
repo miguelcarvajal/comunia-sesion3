@@ -19,7 +19,13 @@ Así es como, mañana, un flujo automático recibirá datos de otro sistema.
 
 ## Nivel C · Vuela
 
-> Escribe un script que consulte la API del INE de E3 y envíe un aviso a mi webhook **solo si** el último valor ha cambiado respecto a la última vez. Guarda el último valor en un archivo para comparar.
+Un aviso de verdad salta **cuando algo cambia**. `scripts/vigilante.py` mira cada pocos segundos el último cambio de Wikipedia en español (se editan varias páginas por segundo) y avisa a tu webhook **solo si hay algo nuevo**.
+
+> Lee scripts/vigilante.py y explícame en tres líneas qué hace. Después ejecútalo con mi dirección de webhook.site [pega tu URL], comprobando cada 10 segundos y 12 veces.
+
+Mira webhook.site mientras funciona: irá llegando un aviso nuevo cada pocos segundos, con la página editada y la hora. Cuando no hay cambios, no se envía nada. Se para solo a los dos minutos. En Codex, acepta que el comando use internet.
+
+Después piensa en tu trabajo: ¿qué cambio te gustaría que te avisara así? Un pago recibido, un formulario nuevo, una convocatoria publicada… Eso es lo que mañana convertiréis en disparador de un flujo.
 
 ## Evidencia
 

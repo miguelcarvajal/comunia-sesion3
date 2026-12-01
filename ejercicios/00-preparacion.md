@@ -16,7 +16,8 @@ Antes de empezar, comprueba que tu agente ve la carpeta y sus servidores.
    - En **Claude Code** y en **VS Code**, al abrir la carpeta aparece un aviso para aprobar los servidores de `.mcp.json` o `.vscode/mcp.json`: acéptalo.
    - En **otros agentes**, deja que el agente te guíe para añadirlos por URL.
 
-4. Si algo no funciona, trabaja con tu pareja en la pantalla que sí funcione.
+4. **En VS Code con Copilot** puede aparecer una ventana «Keep your customizations working» que propone migrar los servidores MCP: pulsa **Ignore**. Ya están configurados.
+5. Si algo no funciona, trabaja con tu pareja en la pantalla que sí funcione.
 
 ## Evidencia
 

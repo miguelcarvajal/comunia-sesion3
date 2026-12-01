@@ -19,6 +19,14 @@ Las tareas de tu ordenador se paran cuando lo apagas. En la nube, un proceso des
 4. A partir de mañana se ejecutará solo cada día a las 8:00 (hora peninsular en invierno). En la pestaña **Commits** verás el historial: cada cambio en los datos queda guardado.
 5. **Publicar (opcional):** en Netlify, «Add new site › Import an existing project» y elige tu repositorio. El archivo `netlify.toml` ya le dice que publique la carpeta `web`.
 
+### Nivel B, con tu agente en lugar de la web
+
+Si usas VS Code con Copilot (o un agente con el servidor MCP de GitHub conectado), deja que el agente haga los pasos 1 a 3 y tú solo los apruebas. ¿No lo tienes conectado? Sigue la [ayuda para conectar GitHub](ayuda-github-mcp.md).
+
+> Usa el servidor MCP de GitHub. Crea en mi cuenta un repositorio público llamado mi-panel a partir de la plantilla miguelcarvajal/comunia-sesion3. Después cambia el título en config.json por «[mi título]», lanza la acción «Actualizar datos» y dime si ha terminado bien. Pídeme confirmación antes de cada paso que cree o modifique algo.
+
+Si el agente no puede crear un repositorio desde una plantilla, te propondrá otro camino (una copia o subir los archivos): revísalo antes de aceptar.
+
 ## Nivel C · Vuela
 
 > **Objetivo:** cada día a las 8:00, descarga [datos] y añádelos al panel.

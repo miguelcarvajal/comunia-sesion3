@@ -75,6 +75,12 @@ Ahora cambia `"horizonte_dias": 7` por `30` en `mcp-propio/config.json`, guarda 
 
 > Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [una tabla del INE de mi interés; usa el servidor MCP ine para encontrarla], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.
 
+## E5 · Con el MCP de GitHub
+
+> Usa el servidor MCP de GitHub. Crea en mi cuenta un repositorio público llamado mi-panel a partir de la plantilla miguelcarvajal/comunia-sesion3. Después cambia el título en config.json por «[mi título]», lanza la acción «Actualizar datos» y dime si ha terminado bien. Pídeme confirmación antes de cada paso que cree o modifique algo.
+
+¿No tienes GitHub conectado? `ejercicios/ayuda-github-mcp.md`.
+
 ## E6 · Tu harness
 
 > Lee plantillas/seccion-agents.md. Con lo que hemos hecho hoy, propón una sección nueva para mi AGENTS.md: qué conectores y servidores MCP uso, qué permiso tiene cada uno, qué fuentes de datos consulto y cómo compruebo las cifras. Enséñamela antes de guardarla.

@@ -1,7 +1,7 @@
 """Descarga las tablas del INE de config.json y genera los CSV y la página web.
 
 Se ejecuta a mano (python scripts/actualizar.py) o cada mañana en GitHub Actions.
-Solo usa la biblioteca estándar de Python: no hay que instalar nada.
+Solo usa la biblioteca estándar de Python: no necesita paquetes adicionales, pero sí tener Python.
 """
 
 import csv

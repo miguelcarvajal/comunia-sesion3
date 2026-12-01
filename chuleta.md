@@ -53,7 +53,7 @@ Parte 1, en el navegador: la URL del INE de la tabla de direcciones. Cambia `nul
 
 > ¿Qué herramientas te da el servidor mi-mcp? Explícame cada una en una línea.
 
-> Usa mi-mcp: ¿qué facturas pendientes vencen próximamente y cuánto suman? Dime también la fecha de referencia y la regla que ha aplicado.
+> Usa mi-mcp: ¿qué facturas pendientes vencen próximamente y cuál es su importe total? Separa cobros (emitidas) y pagos (recibidas). Dime también la fecha de referencia y la regla que ha aplicado.
 
 Ahora cambia `"horizonte_dias": 7` por `30` en `mcp-propio/config.json`, guarda y repite **la misma** pregunta. Si responde de memoria: «vuelve a consultar mi-mcp».
 

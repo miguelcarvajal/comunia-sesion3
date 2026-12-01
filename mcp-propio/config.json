@@ -11,16 +11,26 @@
           "operacion": "proximos",
           "columna_fecha": "vencimiento",
           "horizonte_dias": 7,
-          "excluir": { "estado": ["pagada"] },
-          "total_de": "importe"
+          "excluir": {
+            "estado": [
+              "pagada"
+            ]
+          },
+          "total_de": "importe",
+          "nota_total": "Importe total de las facturas pendientes próximas a vencer. Suma cobros (emitidas) y pagos (recibidas): no es lo que te deben ni un saldo de tesorería. Para separarlos, usa la columna tipo."
         },
         {
           "nombre": "facturas_vencidas",
           "descripcion": "Facturas cuyo vencimiento es anterior a la fecha de referencia y que no están pagadas. Úsala para impagos o retrasos.",
           "operacion": "vencidos",
           "columna_fecha": "vencimiento",
-          "excluir": { "estado": ["pagada"] },
-          "total_de": "importe"
+          "excluir": {
+            "estado": [
+              "pagada"
+            ]
+          },
+          "total_de": "importe",
+          "nota_total": "Importe total de las facturas vencidas sin pagar. Puede mezclar cobros (emitidas) y pagos (recibidas): mira la columna tipo."
         },
         {
           "nombre": "pendiente_de_cobro_por_cliente",
@@ -28,14 +38,25 @@
           "operacion": "agrupar",
           "agrupar_por": "cliente_o_proveedor",
           "sumar": "importe",
-          "solo": { "tipo": ["emitida"] },
-          "excluir": { "estado": ["pagada"] }
+          "solo": {
+            "tipo": [
+              "emitida"
+            ]
+          },
+          "excluir": {
+            "estado": [
+              "pagada"
+            ]
+          }
         },
         {
           "nombre": "buscar_facturas",
           "descripcion": "Busca facturas por número o por nombre de cliente o proveedor (basta con una parte del nombre).",
           "operacion": "buscar",
-          "columnas": ["numero", "cliente_o_proveedor"]
+          "columnas": [
+            "numero",
+            "cliente_o_proveedor"
+          ]
         }
       ]
     },
@@ -60,7 +81,11 @@
           "descripcion": "Cuántos documentos tiene pendientes de entregar cada subcontrata.",
           "operacion": "agrupar",
           "agrupar_por": "empresa",
-          "solo": { "estado": ["pendiente"] }
+          "solo": {
+            "estado": [
+              "pendiente"
+            ]
+          }
         }
       ]
     },
@@ -78,7 +103,11 @@
           "nombre": "documentacion_pendiente",
           "descripcion": "Incorporaciones a las que les falta documentación, con qué falta y quién es responsable.",
           "operacion": "listar",
-          "solo": { "documentacion": ["pendiente"] }
+          "solo": {
+            "documentacion": [
+              "pendiente"
+            ]
+          }
         }
       ]
     },
@@ -91,7 +120,11 @@
           "operacion": "proximos",
           "columna_fecha": "fecha_limite",
           "horizonte_dias": 7,
-          "excluir": { "estado": ["hecha"] },
+          "excluir": {
+            "estado": [
+              "hecha"
+            ]
+          },
           "total_de": "importe_oportunidad"
         },
         {
@@ -99,7 +132,11 @@
           "descripcion": "Acciones abiertas cuya fecha límite ya ha pasado.",
           "operacion": "vencidos",
           "columna_fecha": "fecha_limite",
-          "excluir": { "estado": ["hecha"] },
+          "excluir": {
+            "estado": [
+              "hecha"
+            ]
+          },
           "total_de": "importe_oportunidad"
         },
         {
@@ -107,7 +144,11 @@
           "descripcion": "Cuántas acciones abiertas tiene cada persona del equipo.",
           "operacion": "agrupar",
           "agrupar_por": "responsable",
-          "excluir": { "estado": ["hecha"] }
+          "excluir": {
+            "estado": [
+              "hecha"
+            ]
+          }
         }
       ]
     },
@@ -118,7 +159,10 @@
           "nombre": "buscar_piezas",
           "descripcion": "Busca piezas de comunicación ya hechas por título o por tema.",
           "operacion": "buscar",
-          "columnas": ["pieza", "tema"]
+          "columnas": [
+            "pieza",
+            "tema"
+          ]
         },
         {
           "nombre": "interacciones_por_canal",
@@ -126,7 +170,11 @@
           "operacion": "agrupar",
           "agrupar_por": "canal",
           "sumar": "interacciones",
-          "solo": { "estado": ["publicada"] }
+          "solo": {
+            "estado": [
+              "publicada"
+            ]
+          }
         },
         {
           "nombre": "guia_de_marca",

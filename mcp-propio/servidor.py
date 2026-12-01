@@ -2,7 +2,7 @@
 
 Lo arranca tu agente (Claude Code, Codex, VS Code...) a partir de .mcp.json o
 .vscode/mcp.json. No hay que ejecutarlo a mano. Solo usa la biblioteca estándar
-de Python: no hay que instalar nada.
+de Python: no necesita paquetes adicionales, pero sí tener Python.
 
 Qué tabla lee y qué herramientas ofrece se decide en config.json. Las reglas
 (plazos, estados que se excluyen, fecha de referencia) se leen en CADA consulta:
@@ -158,6 +158,8 @@ def ejecutar(nombre, args):
     }
     if h.get("total_de") and res:
         salida["total"] = round(sum(a_numero(f.get(h["total_de"], 0)) for f in res), 2)
+        if h.get("nota_total"):
+            salida["que_es_el_total"] = h["nota_total"]
     return salida
 
 

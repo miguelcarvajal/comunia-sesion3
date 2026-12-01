@@ -29,6 +29,7 @@ Todo se decide en `config.json`. El servidor (`servidor.py`) no hace falta tocar
 | `excluir` / `solo` | Filtros por columna: `{"estado": ["pagada"]}`. | En la siguiente consulta |
 | `agrupar_por`, `sumar` | Para `agrupar`: por qué columna y qué suma (sin `sumar`, cuenta registros). | En la siguiente consulta |
 | `total_de` | Columna numérica que se suma al final del resultado. | En la siguiente consulta |
+| `nota_total` | Explica qué significa ese total (por ejemplo, si mezcla cobros y pagos). | En la siguiente consulta |
 | `columnas` | Para `buscar`: en qué columnas busca el texto. | En la siguiente consulta |
 | `archivo` | Para `documento`: el texto que devuelve (una guía, un procedimiento). | En la siguiente consulta |
 

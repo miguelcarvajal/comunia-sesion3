@@ -18,7 +18,7 @@ La plantilla está en `mcp-propio/`:
 
 | Archivo | Qué es |
 |---|---|
-| `servidor.py` | El servidor. Ya sabe buscar, filtrar por fechas, sumar, agrupar y ordenar. No hace falta tocarlo. |
+| `servidor.py` | El servidor. Ya sabe buscar, filtrar por fechas, sumar, agrupar y ordenar. No hace falta tocarlo. Sin paquetes adicionales; necesita Python. |
 | `config.json` | Qué tabla lee, qué herramientas ofrece y qué reglas aplica. **Esto es lo que tú cambias.** |
 | `datos/` | Tablas de ejemplo (ficticias): facturas, documentación de subcontratas, incorporaciones, seguimientos comerciales y piezas de comunicación. |
 
@@ -32,9 +32,9 @@ Este MCP **lo arranca tu agente en tu ordenador**: no se añade pegando una URL,
 
 2. **Pregunta:**
 
-   > Usa mi-mcp: ¿qué facturas pendientes vencen próximamente y cuánto suman? Dime también la fecha de referencia y la regla que ha aplicado.
+   > Usa mi-mcp: ¿qué facturas pendientes vencen próximamente y cuál es su importe total? Separa cobros (emitidas) y pagos (recibidas). Dime también la fecha de referencia y la regla que ha aplicado.
 
-   Apunta el resultado: cuántas facturas y el total.
+   Apunta el resultado: cuántas facturas y el importe total. Ojo: ese total **suma cobros y pagos**; no es lo que te deben ni un saldo de tesorería.
 
 3. **Cambia una regla.** Abre `mcp-propio/config.json`, busca `"horizonte_dias": 7` dentro de `proximos_vencimientos` y cámbialo por `30`. Guarda. (También puedes pedírselo a tu agente.)
 

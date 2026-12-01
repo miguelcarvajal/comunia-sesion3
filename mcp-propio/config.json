@@ -17,7 +17,7 @@
             ]
           },
           "total_de": "importe",
-          "nota_total": "Importe total de las facturas pendientes próximas a vencer. Suma cobros (emitidas) y pagos (recibidas): no es lo que te deben ni un saldo de tesorería. Para separarlos, usa la columna tipo."
+          "nota_total": "Importes en euros. Importe total de las facturas pendientes próximas a vencer. Suma cobros (emitidas) y pagos (recibidas): no es lo que te deben ni un saldo de tesorería. Para separarlos, usa la columna tipo."
         },
         {
           "nombre": "facturas_vencidas",
@@ -30,7 +30,7 @@
             ]
           },
           "total_de": "importe",
-          "nota_total": "Importe total de las facturas vencidas sin pagar. Puede mezclar cobros (emitidas) y pagos (recibidas): mira la columna tipo."
+          "nota_total": "Importes en euros. Importe total de las facturas vencidas sin pagar. Puede mezclar cobros (emitidas) y pagos (recibidas): mira la columna tipo."
         },
         {
           "nombre": "pendiente_de_cobro_por_cliente",
@@ -125,7 +125,8 @@
               "hecha"
             ]
           },
-          "total_de": "importe_oportunidad"
+          "total_de": "importe_oportunidad",
+          "nota_total": "Importe estimado de las oportunidades, en euros."
         },
         {
           "nombre": "seguimientos_atrasados",
@@ -137,7 +138,8 @@
               "hecha"
             ]
           },
-          "total_de": "importe_oportunidad"
+          "total_de": "importe_oportunidad",
+          "nota_total": "Importe estimado de las oportunidades, en euros."
         },
         {
           "nombre": "pendientes_por_responsable",

@@ -35,6 +35,7 @@ Cuando la persona diga, por ejemplo, «vamos con E3 nivel A», lee `ejercicios/E
 ## Servidor MCP propio (mi-mcp)
 
 - Es local: lo arranca el cliente con `python3 mcp-propio/servidor.py` (ya configurado en `.mcp.json` y `.vscode/mcp.json`). Solo usa la biblioteca estándar.
+- **En Codex** no basta con los archivos de la carpeta: Codex no lee `.mcp.json` ni `.vscode/mcp.json`. Regístralo con `codex mcp add mi-mcp -- python3 <ruta absoluta de esta carpeta>/mcp-propio/servidor.py` (enseña el comando antes de ejecutarlo) y pide a la persona que refresque Codex o abra una conversación nueva. Hasta entonces, no ejecutes el servidor a mano para imitar sus herramientas.
 - **Si no arranca** (sobre todo en Windows), comprueba qué ejecutable de Python funciona (`python3`, `python` o `py`; prueba `--version`) y ajusta `command` en esos dos archivos. Explica el cambio antes de hacerlo. Si no hay Python, dilo: la persona trabajará con su pareja.
 - Las reglas de cada herramienta (`horizonte_dias`, `excluir`, `solo`, `fecha_referencia`) se leen en cada consulta: tras cambiarlas, **vuelve a llamar a la herramienta**; no respondas con el resultado anterior.
 - Si cambian `caso`, nombres, descripciones u operaciones, hay que reconectar el servidor (en Claude Code, `/mcp`). Díselo a la persona.
@@ -60,6 +61,8 @@ Claude Code los lee de `.mcp.json` y VS Code de `.vscode/mcp.json`: al abrir la 
 
 - Usa los servidores MCP **como herramientas**. Si un servidor no aparece entre tus herramientas, **no lo imites** con `curl`, scripts o peticiones manuales, y **no busques en la web en su lugar**. Di que no lo ves y explica cómo cargarlo.
 - Muchos agentes cargan los servidores al empezar la conversación. **En Codex**, después de registrar un servidor hay que refrescar o abrir una conversación nueva; en `/mcp` debe aparecer como «Habilitado» («Autenticación no admitida» es normal: estos servidores no piden clave).
+- Si el servidor que usas **no tiene la información** que se pide, dilo y propón el servidor adecuado de la lista siguiente. No sustituyas sus datos por búsquedas web salvo que la persona te lo pida: en este ejercicio se trata de ver qué aporta cada servidor.
+- Sí puedes **abrir los enlaces oficiales** que devuelve el servidor (convocatoria, norma, tabla) para comprobar un dato. Si no puedes leer un documento, dilo, como cualquier otra limitación.
 - Elige el servidor que corresponde a la pregunta: ayudas y convocatorias, `subvenciones`; leyes y normas, `boe`; contratos públicos, `licitaciones`; empresas, `borme`; cuentas municipales, `ayuntamientos`; estadísticas, `ine`. Si la persona quiere otro servidor del catálogo (https://reforma-digital.es/developers/mcp), sigue el mismo patrón de URL.
 
 ## API del INE

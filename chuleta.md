@@ -67,6 +67,14 @@ Ahora cambia `"horizonte_dias": 7` por `30` en `mcp-propio/config.json`, guarda 
 
 > Usa mi-mcp (caso comunicacion): lee la guía de marca y las piezas con más interacciones, y redacta un borrador de publicación para LinkedIn sobre ayudas a la eficiencia energética usando el servidor subvenciones. No lo publiques: lo reviso yo.
 
+> Registra en Codex el servidor MCP local mi-mcp. Se arranca con el comando python3 y como argumento la ruta absoluta de mcp-propio/servidor.py de esta carpeta (usa codex mcp add). Enséñame el comando antes de ejecutarlo.
+
+(Solo en Codex. Después, refresca y comprueba con `/mcp`.)
+
+> Usa mi-mcp con el caso obra: para cada subcontrata con documentación caducada o pendiente, prepara un correo con lo que le falta y la fecha, y déjalo en borrador en mi correo. No envíes nada: los reviso yo.
+
+(Antes, cambia `"caso"` a `"obra"` en `mcp-propio/config.json` y reconecta mi-mcp.)
+
 > Si mi-mcp no arranca: comprueba qué ejecutable de Python funciona en mi equipo y ajusta mi-mcp en .mcp.json y .vscode/mcp.json. Explícame el cambio antes de hacerlo.
 
 ## E4 · Webhook

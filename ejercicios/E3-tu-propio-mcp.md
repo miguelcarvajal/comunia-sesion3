@@ -22,7 +22,13 @@ La plantilla está en `mcp-propio/`:
 | `config.json` | Qué tabla lee, qué herramientas ofrece y qué reglas aplica. **Esto es lo que tú cambias.** |
 | `datos/` | Tablas de ejemplo (ficticias): facturas, documentación de subcontratas, incorporaciones, seguimientos comerciales y piezas de comunicación. |
 
-Este MCP **lo arranca tu agente en tu ordenador**: no se añade pegando una URL, como los de E2. Ya está configurado en `.mcp.json` (Claude Code) y `.vscode/mcp.json` (VS Code); solo tienes que aprobar `mi-mcp`. Necesita Python: si no arranca, pide a tu agente «comprueba qué ejecutable de Python funciona en mi equipo y ajusta mi-mcp».
+Este MCP **lo arranca tu agente en tu ordenador**: no se añade pegando una URL, como los de E2. Ya está configurado en `.mcp.json` (Claude Code) y `.vscode/mcp.json` (VS Code); solo tienes que aprobar `mi-mcp`.
+
+**En Codex** hay que registrarlo una vez, porque Codex no lee esos archivos:
+
+> Registra en Codex el servidor MCP local mi-mcp. Se arranca con el comando python3 y como argumento la ruta absoluta de mcp-propio/servidor.py de esta carpeta (usa codex mcp add). Enséñame el comando antes de ejecutarlo.
+
+Después refresca Codex o abre una conversación nueva y comprueba con `/mcp` que `mi-mcp` sale como «Habilitado». El registro guarda la ruta completa de la carpeta: si después la mueves o le cambias el nombre, vuelve a registrarlo. Si el agente ejecuta el servidor a mano desde la terminal en lugar de usarlo como herramienta, es que aún no lo tiene cargado. Necesita Python: si no arranca, pide a tu agente «comprueba qué ejecutable de Python funciona en mi equipo y ajusta mi-mcp».
 
 ### Nivel A · Todos con el caso de finanzas
 
@@ -70,6 +76,10 @@ Combina tu servidor con uno de E2 en un mismo encargo, por tema o territorio. Po
 > Usa mi-mcp (caso organizacion) para ver qué clientes tienen seguimientos esta semana y, con el servidor subvenciones, busca ayudas abiertas relacionadas con su sector. Prepara un informe de una página e indica, junto a cada dato, de qué fuente sale.
 
 > Usa mi-mcp (caso comunicacion): lee la guía de marca y las piezas con más interacciones, y redacta un borrador de publicación para LinkedIn sobre ayudas a la eficiencia energética usando el servidor subvenciones. No lo publiques: lo reviso yo.
+
+O combínalo con tu correo, conectado en la sesión 2 (antes, cambia `"caso"` a `"obra"` y reconecta):
+
+> Usa mi-mcp con el caso obra: para cada subcontrata con documentación caducada o pendiente, prepara un correo con lo que le falta y la fecha, y déjalo en borrador en mi correo. No envíes nada: los reviso yo.
 
 Los clientes de las tablas son **ficticios**: no busques sus nombres en BORME ni saques conclusiones de que no aparezcan.
 

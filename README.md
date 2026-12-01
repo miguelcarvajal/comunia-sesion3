@@ -11,7 +11,16 @@ Esta carpeta es tu espacio de trabajo para la tarde. No hace falta saber program
 1. En la página del repositorio en GitHub, pulsa el botón verde **Code** y después **Download ZIP**.
 2. Descomprime el ZIP. Si hiciste el ejercicio E0 de la sesión 2, muévelo dentro de tu carpeta `AI-Workspace`.
 
-**Si ya usas Git:** `git clone` con la dirección del repositorio.
+**Desde VS Code (necesita Git):** así podrás recibir las correcciones que se hagan durante el curso.
+
+1. Abre la paleta de comandos: `Cmd+Shift+P` (Mac) o `Ctrl+Shift+P` (Windows).
+2. Escribe **Git: Clone** y pega la dirección del repositorio: `https://github.com/miguelcarvajal/comunia-sesion3`.
+3. Elige dónde guardarlo (por ejemplo, tu carpeta `AI-Workspace`) y pulsa **Abrir** cuando te lo pregunte.
+4. Para recibir cambios más adelante: icono de **control de código fuente** (barra lateral) › **Sincronizar cambios**, o la paleta de comandos › **Git: Pull**.
+
+Si VS Code avisa de que falta Git: en Mac te propondrá instalar las herramientas de línea de comandos; en Windows, instala [Git para Windows](https://git-scm.com/download/win). Si prefieres no instalar nada, usa el ZIP.
+
+**Si ya usas Git en la terminal:** `git clone https://github.com/miguelcarvajal/comunia-sesion3`.
 
 **Para el nivel B de E5** necesitarás tu propia copia en GitHub: botón **Use this template › Create a new repository** (cuenta gratuita de GitHub).
 

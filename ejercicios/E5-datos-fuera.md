@@ -9,6 +9,10 @@ Las tareas de tu ordenador se paran cuando lo apagas. En la nube, un proceso des
 
    > Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [una tabla del INE de mi interés; usa el servidor MCP ine para encontrarla], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.
 
+   Los datos del panel los descarga el script directamente de la API oficial del INE; el servidor MCP solo sirve para encontrar la tabla y sus filtros. Para comprobarlos, abre la tabla en la web del INE (`https://www.ine.es/jaxiT3/Tabla.htm?t=<número>`) y compara un valor.
+
+> **Nota.** El servidor `ine` de esta carpeta es de un proyecto independiente. El INE tiene uno oficial (https://github.com/es-ine/mcp), más estricto: obliga al agente a seguir cinco pasos y da la fuente de cada dato. Hoy hay que instalarlo en tu ordenador (Python 3.11 o superior y la herramienta `uv`). Cuando el INE lo publique en internet, se conectará pegando una URL, como los de E2. Nivel C: si tu equipo lo permite, pide a tu agente que te guíe para instalarlo y compara las dos respuestas.
+
 3. **Publicar (opcional):** en https://app.netlify.com/drop arrastra la carpeta `web`. Te da una dirección que puedes abrir desde el móvil.
 
 ## Nivel B · Con GitHub, desde el navegador

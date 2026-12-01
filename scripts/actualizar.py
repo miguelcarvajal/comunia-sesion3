@@ -81,14 +81,72 @@ def bloque_html(fuente, url, filas):
     )
 
 
+COLORES = ["#e1071b", "#1f6fd1", "#2a9d5c", "#d98e04"]
+
+
+def grafico_html(grafico, filas_por_id):
+    """Gráfico de líneas en SVG con una línea por fuente indicada en config.json."""
+    series = []
+    for i, id_fuente in enumerate(grafico["fuentes"]):
+        puntos = {f["fecha"]: f for f in filas_por_id.get(id_fuente, []) if isinstance(f["valor"], (int, float))}
+        etiqueta = grafico.get("etiquetas", [])[i] if i < len(grafico.get("etiquetas", [])) else id_fuente
+        series.append((etiqueta, puntos))
+    fechas = sorted({fecha for _, puntos in series for fecha in puntos})
+    valores = [p["valor"] for _, puntos in series for p in puntos.values()]
+    if not fechas or not valores:
+        return ""
+    ancho, alto, izq, der, arriba, abajo = 720, 320, 48, 16, 16, 56
+    vmin, vmax = min(valores), max(valores)
+    margen = (vmax - vmin) * 0.1 or 1
+    vmin, vmax = vmin - margen, vmax + margen
+    x = lambda i: izq + (ancho - izq - der) * (i / max(len(fechas) - 1, 1))
+    y = lambda v: arriba + (alto - arriba - abajo) * (1 - (v - vmin) / (vmax - vmin))
+    partes = []
+    for k in range(5):
+        v = vmin + (vmax - vmin) * k / 4
+        partes.append(
+            f'<line x1="{izq}" x2="{ancho - der}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="rejilla"/>'
+            f'<text x="{izq - 6}" y="{y(v) + 4:.1f}" text-anchor="end" class="eje">{numero_es(v)}</text>'
+        )
+    periodos = {}
+    for _, puntos in series:
+        for fecha, p in puntos.items():
+            periodos[fecha] = p["periodo"]
+    for i, fecha in enumerate(fechas):
+        partes.append(
+            f'<text x="{x(i):.1f}" y="{alto - abajo + 18}" text-anchor="middle" class="eje">'
+            f'{html.escape(periodos[fecha])}</text>'
+        )
+    leyenda = []
+    for n, (etiqueta, puntos) in enumerate(series):
+        color = COLORES[n % len(COLORES)]
+        trazo = [(x(fechas.index(f)), y(p["valor"])) for f, p in sorted(puntos.items())]
+        partes.append(
+            f'<polyline fill="none" stroke="{color}" stroke-width="2.5" '
+            f'points="{" ".join(f"{px:.1f},{py:.1f}" for px, py in trazo)}"/>'
+        )
+        partes.extend(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.5" fill="{color}"/>' for px, py in trazo)
+        leyenda.append(f'<span><i style="background:{color}"></i>{html.escape(etiqueta)}</span>')
+    return (
+        f'<section><h2>{html.escape(grafico["titulo"])}</h2>'
+        f'<svg viewBox="0 0 {ancho} {alto - abajo + 30}" class="grafico" role="img" '
+        f'aria-label="{html.escape(grafico["titulo"])}">{"".join(partes)}</svg>'
+        f'<p class="leyenda">{"".join(leyenda)}</p></section>'
+    )
+
+
 def main():
     config = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
     bloques = []
+    filas_por_id = {}
     for fuente in config["fuentes"]:
         url, filas = descargar(fuente)
+        filas_por_id[fuente["id"]] = filas
         ruta = guardar_csv(fuente, filas)
         print(f"{fuente['id']}: {len(filas)} filas -> {ruta.relative_to(RAIZ)}")
         bloques.append(bloque_html(fuente, url, filas))
+    if "grafico" in config:
+        bloques.insert(0, grafico_html(config["grafico"], filas_por_id))
     hoy = dt.datetime.now(dt.timezone.utc).strftime("%d/%m/%Y %H:%M UTC")
     plantilla = (RAIZ / "web" / "plantilla.html").read_text(encoding="utf-8")
     pagina = (

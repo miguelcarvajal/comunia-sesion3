@@ -22,11 +22,21 @@ Hay dos caminos. Elige el que te funcione:
 
 ## Nivel B · Tu tarea
 
-Cambia las fuentes y el tema por los de la tarea que elegiste en la sesión 1. Cuando funcione dos veces a mano, conviértelo en **tarea programada** de lunes a viernes, como en la sesión 2.
+Cambia las fuentes y el tema por los de la tarea que elegiste en la sesión 1. Después **fija el permiso de cada herramienta** que use:
+
+| Acción | Permiso |
+|---|---|
+| Leer (buscar correos, consultar la agenda, consultar datos) | Permitir siempre |
+| Escribir o enviar (borradores, eventos, mensajes) | Con aprobación |
+| Borrar | Bloqueado |
+
+En Claude: Ajustes › Conectores › cada herramienta. En VS Code o Claude Code, el agente te pide permiso la primera vez: elige según la tabla.
 
 ## Nivel C · Vuela
 
-Combina las dos rutas: tu correo y calendario **más** un servidor de datos públicos (por ejemplo, «ayudas nuevas de mi sector» dentro del briefing diario). Después revisa los permisos de cada herramienta: leer en «permitir siempre»; enviar, mover o borrar, «con aprobación» o «bloqueado».
+Suma a tu briefing un servidor de datos públicos de E2 (por ejemplo, «ayudas nuevas de mi sector» junto al correo y la agenda) y comprueba que cada dato lleva su fuente.
+
+Si quieres que se repita cada mañana, puedes programarlo en tu app como en la sesión 2. Es opcional: lo de que funcione sin ti lo vemos en E5.
 
 ## Evidencia
 

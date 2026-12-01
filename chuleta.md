@@ -63,7 +63,7 @@ Ahora cambia `"horizonte_dias": 7` por `30` en `mcp-propio/config.json`, guarda 
 
 (Después, reconecta mi-mcp.)
 
-> Usa mi-mcp (caso organizacion) para ver qué clientes tienen seguimientos esta semana y, con el servidor subvenciones, busca ayudas abiertas relacionadas con su sector. Prepara un informe de una página e indica, junto a cada dato, de qué fuente sale.
+> Usa mi-mcp (caso organizacion) para ver qué clientes tienen seguimientos esta semana y, con el servidor subvenciones, busca ayudas abiertas para su sector y su municipio (columnas sector y municipio). Prepara un informe de una página e indica, junto a cada dato, de qué fuente sale.
 
 > Usa mi-mcp (caso comunicacion): lee la guía de marca y las piezas con más interacciones, y redacta un borrador de publicación para LinkedIn sobre ayudas a la eficiencia energética usando el servidor subvenciones. No lo publiques: lo reviso yo.
 

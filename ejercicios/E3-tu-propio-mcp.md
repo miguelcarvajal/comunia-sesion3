@@ -71,9 +71,9 @@ Cambiar de caso cambia la lista de herramientas, así que **hay que reconectar `
 
 ### Nivel C · Tu MCP más uno público
 
-Combina tu servidor con uno de E2 en un mismo encargo, por tema o territorio. Por ejemplo:
+Combina tu servidor con uno de E2 en un mismo encargo, por tema o territorio. **Antes de empezar**, cambia `"caso"` al que vayas a usar y reconecta `mi-mcp` (en Codex, refresca o abre una conversación nueva); comprueba con `/mcp` que salen sus herramientas. Por ejemplo:
 
-> Usa mi-mcp (caso organizacion) para ver qué clientes tienen seguimientos esta semana y, con el servidor subvenciones, busca ayudas abiertas relacionadas con su sector. Prepara un informe de una página e indica, junto a cada dato, de qué fuente sale.
+> Usa mi-mcp (caso organizacion) para ver qué clientes tienen seguimientos esta semana y, con el servidor subvenciones, busca ayudas abiertas para su sector y su municipio (columnas sector y municipio). Prepara un informe de una página e indica, junto a cada dato, de qué fuente sale.
 
 > Usa mi-mcp (caso comunicacion): lee la guía de marca y las piezas con más interacciones, y redacta un borrador de publicación para LinkedIn sobre ayudas a la eficiencia energética usando el servidor subvenciones. No lo publiques: lo reviso yo.
 

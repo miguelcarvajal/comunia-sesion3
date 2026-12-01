@@ -2,6 +2,16 @@
 
 Las tareas de tu ordenador se paran cuando lo apagas. En la nube, un proceso descarga los datos cada mañana, guarda el historial y publica una página. Esta carpeta ya trae ese proceso: `config.json` dice qué datos; `scripts/actualizar.py` los descarga y genera `web/index.html`; `.github/workflows/actualizar.yml` lo ejecuta cada día en GitHub.
 
+## ¿Quién actualiza tu página?
+
+| | En tu equipo | Netlify Drop (nivel A) | GitHub + Netlify (nivel B) |
+|---|---|---|---|
+| **Quién la actualiza** | Tú, con el script | Tú, arrastrando la carpeta | GitHub Actions |
+| **Cuándo** | Cuando ejecutas el script | Cada vez que la subes | Cada mañana, sola |
+| **Quién la ve** | Solo tú | Cualquiera con el enlace | Cualquiera, con historial |
+
+Netlify Drop publica una **foto fija**: para actualizarla hay que volver a subirla. En el nivel B hay dos piezas: **GitHub Actions** ejecuta el script cada mañana y guarda el cambio con su historial, y **Netlify** solo publica cuando el repositorio cambia. Solo esa forma funciona sin ti.
+
 ## Nivel A · Sin GitHub
 
 1. Ve la página tal como viene: abre `web/index.html` con tu navegador (doble clic).

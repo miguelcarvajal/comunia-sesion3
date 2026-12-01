@@ -21,7 +21,7 @@ Netlify Drop publica una **foto fija**: para actualizarla hay que volver a subir
 
    Los datos del panel los descarga el script directamente de la API oficial del INE; el servidor MCP solo sirve para encontrar la tabla y sus filtros. Para comprobarlos, abre la tabla en la web del INE (`https://www.ine.es/jaxiT3/Tabla.htm?t=<número>`) y compara un valor.
 
-> **Nota.** El servidor `ine` de esta carpeta es de un proyecto independiente. El INE tiene uno oficial (https://github.com/es-ine/mcp), más estricto: obliga al agente a seguir cinco pasos y da la fuente de cada dato. Hoy hay que instalarlo en tu ordenador (Python 3.11 o superior y la herramienta `uv`). Cuando el INE lo publique en internet, se conectará pegando una URL, como los de E2. Nivel C: si tu equipo lo permite, pide a tu agente que te guíe para instalarlo y compara las dos respuestas.
+> **Nota.** El servidor `ine` de esta carpeta es de un proyecto independiente. El INE tiene uno oficial (https://github.com/es-ine/mcp), más estricto: obliga al agente a seguir cinco pasos y da la fuente de cada dato. Hoy hay que instalarlo en tu ordenador (Python 3.11 o superior y la herramienta `uv`). Cuando el INE lo publique en internet, se conectará pegando una URL, como los de E1. Nivel C: si tu equipo lo permite, pide a tu agente que te guíe para instalarlo y compara las dos respuestas.
 
 3. **Publicar (opcional):** en https://app.netlify.com/drop arrastra la carpeta `web`. Te da una dirección que puedes abrir desde el móvil.
 

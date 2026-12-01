@@ -1,4 +1,4 @@
-# E2 · Un MCP para todos (15 minutos)
+# E1 · Un MCP para todos (15 minutos)
 
 En la sesión 2 viste que TickTick se conecta pegando una URL: es un servidor MCP **remoto**. Hoy haces lo mismo con datos públicos de España. No hace falta cuenta ni clave.
 
@@ -15,7 +15,7 @@ En la sesión 2 viste que TickTick se conecta pegando una URL: es un servidor MC
 
 **Elige el servidor según la pregunta.** Si preguntas por ayudas al servidor `boe`, no encontrará convocatorias: eso está en `subvenciones`.
 
-> **Nota.** El servidor `ine` de esta carpeta es de un proyecto independiente. El INE tiene uno oficial (https://github.com/es-ine/mcp), más estricto: obliga al agente a seguir cinco pasos y da la fuente de cada dato. Hoy hay que instalarlo en tu ordenador (Python 3.11 o superior y la herramienta `uv`). Cuando el INE lo publique en internet, se conectará pegando una URL, como los de E2. Nivel C: si tu equipo lo permite, pide a tu agente que te guíe para instalarlo y compara las dos respuestas.
+> **Nota.** El servidor `ine` de esta carpeta es de un proyecto independiente. El INE tiene uno oficial (https://github.com/es-ine/mcp), más estricto: obliga al agente a seguir cinco pasos y da la fuente de cada dato. Hoy hay que instalarlo en tu ordenador (Python 3.11 o superior y la herramienta `uv`). Cuando el INE lo publique en internet, se conectará pegando una URL, como los de este ejercicio. Nivel C: si tu equipo lo permite, pide a tu agente que te guíe para instalarlo y compara las dos respuestas.
 
 Hay más en el catálogo: https://reforma-digital.es/developers/mcp. Es un proyecto independiente y experimental: comprueba siempre la fuente que te devuelve.
 

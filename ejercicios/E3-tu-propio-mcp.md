@@ -22,7 +22,7 @@ La plantilla está en `mcp-propio/`:
 | `config.json` | Qué tabla lee, qué herramientas ofrece y qué reglas aplica. **Esto es lo que tú cambias.** |
 | `datos/` | Tablas de ejemplo (ficticias): facturas, documentación de subcontratas, incorporaciones, seguimientos comerciales y piezas de comunicación. |
 
-Este MCP **lo arranca tu agente en tu ordenador**: no se añade pegando una URL, como los de E2. Ya está configurado en `.mcp.json` (Claude Code) y `.vscode/mcp.json` (VS Code); solo tienes que aprobar `mi-mcp`.
+Este MCP **lo arranca tu agente en tu ordenador**: no se añade pegando una URL, como los de E1. Ya está configurado en `.mcp.json` (Claude Code) y `.vscode/mcp.json` (VS Code); solo tienes que aprobar `mi-mcp`.
 
 **En Codex** hay que registrarlo una vez, porque Codex no lee esos archivos:
 
@@ -71,7 +71,7 @@ Cambiar de caso cambia la lista de herramientas, así que **hay que reconectar `
 
 ### Nivel C · Tu MCP más uno público
 
-Combina tu servidor con uno de E2 en un mismo encargo, por tema o territorio. **Antes de empezar**, cambia `"caso"` al que vayas a usar y reconecta `mi-mcp` (en Codex, refresca o abre una conversación nueva); comprueba con `/mcp` que salen sus herramientas. Por ejemplo:
+Combina tu servidor con uno de E1 en un mismo encargo, por tema o territorio. **Antes de empezar**, cambia `"caso"` al que vayas a usar y reconecta `mi-mcp` (en Codex, refresca o abre una conversación nueva); comprueba con `/mcp` que salen sus herramientas. Por ejemplo:
 
 > Usa mi-mcp (caso organizacion) para ver qué clientes tienen seguimientos esta semana y, con el servidor subvenciones, busca ayudas abiertas para su sector y su municipio (columnas sector y municipio). Prepara un informe de una página e indica, junto a cada dato, de qué fuente sale.
 

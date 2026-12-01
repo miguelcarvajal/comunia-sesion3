@@ -26,18 +26,7 @@ Copia, cambia lo que va entre [corchetes] y pega en tu agente.
 | Webhook de prueba | https://webhook.site |
 | Publicar una carpeta | https://app.netlify.com/drop |
 
-## E1 · Briefing (camino web)
-
-> **Fuentes:** mi calendario de hoy y el correo de las últimas 24 horas.
-> **Tarea:** prepara mi briefing: reuniones, pendientes y urgencias.
-> **Formato:** tres bloques, diez líneas como máximo, con enlace a cada correo.
-> **Límite:** no respondas ni muevas nada: solo lee y resume.
-
-## E1 · Briefing (camino carpeta)
-
-> Usa los servidores MCP subvenciones y boe. Prepara un briefing en `briefing.md` con dos bloques: (1) las cinco convocatorias de ayudas abiertas más recientes relacionadas con [eficiencia energética], con plazo y enlace; (2) las tres disposiciones del BOE de hoy que más pueden interesar a una pyme, con enlace. Diez líneas por bloque como máximo. Si un dato no aparece, escribe [FALTA].
-
-## E2 · Preguntas por perfil
+## E1 · Preguntas por perfil
 
 Nombra siempre el servidor. Si tu agente usa la web o `curl` en su lugar, no lo tiene cargado: en Codex, refresca o abre una conversación nueva y comprueba con `/mcp`.
 
@@ -48,6 +37,17 @@ Nombra siempre el servidor. Si tu agente usa la web o `curl` en su lugar, no lo 
 > Usa el servidor boe: ¿qué dice el texto vigente del Estatuto de los Trabajadores sobre el periodo de prueba? Cita el artículo y el enlace.
 
 > Usa el servidor ayuntamientos: ¿cuál es la deuda viva del Ayuntamiento de [Elche] y cuánto tarda en pagar a sus proveedores?
+
+## E2 · Briefing (camino web)
+
+> **Fuentes:** mi calendario de hoy y el correo de las últimas 24 horas.
+> **Tarea:** prepara mi briefing: reuniones, pendientes y urgencias.
+> **Formato:** tres bloques, diez líneas como máximo, con enlace a cada correo.
+> **Límite:** no respondas ni muevas nada: solo lee y resume.
+
+## E2 · Briefing (camino carpeta)
+
+> Usa los servidores MCP subvenciones y boe. Prepara un briefing en `briefing.md` con dos bloques: (1) las cinco convocatorias de ayudas abiertas más recientes relacionadas con [eficiencia energética], con plazo y enlace; (2) las tres disposiciones del BOE de hoy que más pueden interesar a una pyme, con enlace. Diez líneas por bloque como máximo. Si un dato no aparece, escribe [FALTA].
 
 ## E3 · Tu propio MCP
 

@@ -1,4 +1,4 @@
-# E1 · Combina tus herramientas (30 minutos)
+# E2 · Combina tus herramientas (30 minutos)
 
 En la sesión 2 conectaste tu correo y programaste una tarea. Ahora el agente **cruza dos fuentes** en un mismo encargo.
 
@@ -34,7 +34,7 @@ En Claude: Ajustes › Conectores › cada herramienta. En VS Code o Claude Code
 
 ## Nivel C · Vuela
 
-Suma a tu briefing un servidor de datos públicos de E2 (por ejemplo, «ayudas nuevas de mi sector» junto al correo y la agenda) y comprueba que cada dato lleva su fuente.
+Suma a tu briefing un servidor de datos públicos de E1 (por ejemplo, «ayudas nuevas de mi sector» junto al correo y la agenda) y comprueba que cada dato lleva su fuente.
 
 Si quieres que se repita cada mañana, puedes programarlo en tu app como en la sesión 2. Es opcional: lo de que funcione sin ti lo vemos en E5.
 

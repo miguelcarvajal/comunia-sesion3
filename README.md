@@ -43,8 +43,8 @@ Cada ejercicio tiene tres niveles. **Nadie tiene que pasar del A**, y el A ya de
 | Ejercicio | Qué haces | Evidencia |
 |---|---|---|
 | [00 · Preparación](ejercicios/00-preparacion.md) | Compruebas que tu agente lee la carpeta y ve los servidores MCP. | Captura |
-| [E1 · Combina tus herramientas](ejercicios/E1-combina-herramientas.md) | Un briefing que cruza dos fuentes. | Prompt, resultado y permisos |
-| [E2 · Un MCP para todos](ejercicios/E2-mcp-por-url.md) | Conectas un servidor de datos públicos por URL y le preguntas algo de tu trabajo. | Captura y respuesta con fuente |
+| [E1 · Un MCP para todos](ejercicios/E1-mcp-por-url.md) | Conectas un servidor de datos públicos por URL y le preguntas algo de tu trabajo. | Captura y respuesta con fuente |
+| [E2 · Combina tus herramientas](ejercicios/E2-combina-herramientas.md) | Un briefing que cruza dos fuentes. | Prompt, resultado y permisos |
 | [E3 · Tu propio MCP](ejercicios/E3-tu-propio-mcp.md) | Miras una API en el navegador y configuras un servidor MCP que consulta una tabla de trabajo: facturas, subcontratas, incorporaciones, seguimientos o piezas de comunicación. | Configuración cambiada, consulta y comprobación con el CSV |
 | [E4 · Un webhook de prueba](ejercicios/E4-webhook.md) | Ves llegar un aviso a una dirección tuya. | Captura de lo recibido |
 | [E5 · Datos fuera de tu equipo](ejercicios/E5-datos-fuera.md) | Una tabla y una página que se actualizan solas. | Tabla y enlace a la página |

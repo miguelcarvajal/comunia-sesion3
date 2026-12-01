@@ -11,7 +11,7 @@ Antes de empezar, comprueba que tu agente ve la carpeta y sus servidores.
 
 3. Comprueba los servidores MCP:
 
-   > ¿Qué servidores MCP tienes disponibles ahora mismo? Para cada uno, dime en una línea para qué sirve. Si no ves ninguno, explícame cómo añadirlos en tu aplicación usando las URL de AGENTS.md.
+   > ¿Qué servidores MCP tienes disponibles ahora mismo? Para cada uno, dime en una línea para qué sirve. Si no ves ninguno, explícame cómo añadirlos en tu aplicación usando AGENTS.md. Comprueba en especial que mi-mcp arranca.
 
    - En **Claude Code** y en **VS Code**, al abrir la carpeta aparece un aviso para aprobar los servidores de `.mcp.json` o `.vscode/mcp.json`: acéptalo.
    - En **otros agentes**, deja que el agente te guíe para añadirlos por URL.

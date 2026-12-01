@@ -13,13 +13,13 @@ Con una API, tú preguntas. Con un **webhook**, el servicio te avisa cuando pasa
 
 ## Nivel B · Tu tarea
 
-> Envía a mi dirección de webhook.site el resumen de E3 (o de E2) en JSON: fecha, fuente, tres cifras principales y enlace a la fuente.
+> Envía a mi dirección de webhook.site el resultado de E3 en JSON: fecha de referencia, regla aplicada, número de resultados y total.
 
 Así es como, mañana, un flujo automático recibirá datos de otro sistema.
 
 ## Nivel C · Vuela
 
-> Escribe un script que consulte la API de E3 y envíe un aviso a mi webhook **solo si** el último valor ha cambiado respecto a la última vez. Guarda el último valor en un archivo para comparar.
+> Escribe un script que consulte la API del INE de E3 y envíe un aviso a mi webhook **solo si** el último valor ha cambiado respecto a la última vez. Guarda el último valor en un archivo para comparar.
 
 ## Evidencia
 

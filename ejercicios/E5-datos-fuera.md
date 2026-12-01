@@ -7,7 +7,7 @@ Las tareas de tu ordenador se paran cuando lo apagas. En la nube, un proceso des
 1. Ve la página tal como viene: abre `web/index.html` con tu navegador (doble clic).
 2. Pide a tu agente:
 
-   > Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [los datos de E3 o una tabla del INE de mi interés], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.
+   > Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [una tabla del INE de mi interés; usa el servidor MCP ine para encontrarla], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.
 
 3. **Publicar (opcional):** en https://app.netlify.com/drop arrastra la carpeta `web`. Te da una dirección que puedes abrir desde el móvil.
 

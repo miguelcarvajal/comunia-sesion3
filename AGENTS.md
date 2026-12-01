@@ -21,6 +21,7 @@ Esta carpeta contiene las prácticas de la sesión 3 del curso «COMUNIA: Agente
 | `chuleta.md` | Todos los prompts listos para copiar. |
 | `ejercicios/` | Un archivo por ejercicio (00 a E6), con tres niveles: A (guiado), B (su tarea), C (avanzado). |
 | `plantillas/` | Estructura de prompt, sección para su `AGENTS.md` y ficha de portfolio. |
+| `mcp-propio/` | Servidor MCP propio (`mi-mcp`) de E3: consulta tablas CSV de trabajo según `mcp-propio/config.json`. Guía en `mcp-propio/LEEME.md`. |
 | `config.json`, `scripts/actualizar.py` | El panel de datos de E5: descarga tablas del INE y genera `web/index.html`. |
 | `datos/`, `web/` | Datos descargados y página publicable. |
 | `.github/workflows/` | Ejecuta el panel cada mañana en GitHub (nivel B y C de E5). |
@@ -30,6 +31,15 @@ Esta carpeta contiene las prácticas de la sesión 3 del curso «COMUNIA: Agente
 ## Ejercicios
 
 Cuando la persona diga, por ejemplo, «vamos con E3 nivel A», lee `ejercicios/E3-*.md` y guíala paso a paso. Al terminar cada ejercicio, ofrece guardar la evidencia en `portfolio/` con la plantilla `plantillas/portfolio.md`: el prompt usado, el resultado y la fuente.
+
+## Servidor MCP propio (mi-mcp)
+
+- Es local: lo arranca el cliente con `python3 mcp-propio/servidor.py` (ya configurado en `.mcp.json` y `.vscode/mcp.json`). Solo usa la biblioteca estándar.
+- **Si no arranca** (sobre todo en Windows), comprueba qué ejecutable de Python funciona (`python3`, `python` o `py`; prueba `--version`) y ajusta `command` en esos dos archivos. Explica el cambio antes de hacerlo. Si no hay Python, dilo: la persona trabajará con su pareja.
+- Las reglas de cada herramienta (`horizonte_dias`, `excluir`, `solo`, `fecha_referencia`) se leen en cada consulta: tras cambiarlas, **vuelve a llamar a la herramienta**; no respondas con el resultado anterior.
+- Si cambian `caso`, nombres, descripciones u operaciones, hay que reconectar el servidor (en Claude Code, `/mcp`). Díselo a la persona.
+- Solo existen las operaciones `buscar`, `proximos`, `vencidos`, `agrupar`, `listar` y `documento`. No prometas otras: escribir una descripción no crea una función nueva.
+- Las tablas de ejemplo son ficticias. No busques esas empresas o personas en fuentes reales.
 
 ## Servidores MCP de datos públicos
 

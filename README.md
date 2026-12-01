@@ -45,7 +45,7 @@ Cada ejercicio tiene tres niveles. **Nadie tiene que pasar del A**, y el A ya de
 | [00 · Preparación](ejercicios/00-preparacion.md) | Compruebas que tu agente lee la carpeta y ve los servidores MCP. | Captura |
 | [E1 · Combina tus herramientas](ejercicios/E1-combina-herramientas.md) | Un briefing que cruza dos fuentes. | Prompt, resultado y permisos |
 | [E2 · Un MCP para todos](ejercicios/E2-mcp-por-url.md) | Conectas un servidor de datos públicos por URL y le preguntas algo de tu trabajo. | Captura y respuesta con fuente |
-| [E3 · Tu primera API](ejercicios/E3-primera-api.md) | El agente pide datos al INE y los guarda en una tabla. | Script, CSV y tres cifras comprobadas |
+| [E3 · Tu propio MCP](ejercicios/E3-tu-propio-mcp.md) | Miras una API en el navegador y configuras un servidor MCP que consulta una tabla de trabajo: facturas, subcontratas, incorporaciones, seguimientos o piezas de comunicación. | Configuración cambiada, consulta y comprobación con el CSV |
 | [E4 · Un webhook de prueba](ejercicios/E4-webhook.md) | Ves llegar un aviso a una dirección tuya. | Captura de lo recibido |
 | [E5 · Datos fuera de tu equipo](ejercicios/E5-datos-fuera.md) | Una tabla y una página que se actualizan solas. | Tabla y enlace a la página |
 | [E6 · Tu harness por escrito](ejercicios/E6-tu-harness.md) | Amplías tu `AGENTS.md` con lo de hoy. | Tu `AGENTS.md` |
@@ -64,7 +64,7 @@ Todos los prompts están juntos en la [chuleta](chuleta.md).
 | Palabra | En una frase |
 |---|---|
 | **MCP** | El enchufe común que deja a tu agente usar otras aplicaciones y fuentes de datos. |
-| **Conector / servidor MCP** | Lo que hay al otro lado del enchufe: Outlook, el BOE, el INE… |
+| **Conector / servidor MCP** | Lo que hay al otro lado del enchufe: Outlook, el BOE, el INE… o tu propia tabla de trabajo (E3). |
 | **API** | La puerta de un servicio: una dirección web a la que se piden datos con unas reglas fijas. |
 | **JSON** | El formato en que responden las API: campos y valores que una máquina entiende. |
 | **CSV** | Una tabla en texto que se abre con Excel. |

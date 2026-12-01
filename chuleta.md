@@ -47,15 +47,25 @@ Copia, cambia lo que va entre [corchetes] y pega en tu agente.
 
 > ¿Cuál es la deuda viva del Ayuntamiento de [Elche] y cuánto tarda en pagar a sus proveedores?
 
-## E3 · Tu primera API
+## E3 · Tu propio MCP
 
-> **Objetivo:** descarga los datos de esta dirección del INE: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/65349?tv=3:283910&tv=18:454&tv=115:4&nult=8
-> **Método:** escribe y ejecuta un pequeño script (o usa tu herramienta para leer webs si no hay Python). Enséñame la URL que usas.
-> **Salida:** guarda `datos/mi_api.csv` con columnas periodo y valor, y un resumen de cinco líneas en `resumen.md`.
-> **Límites:** no inventes campos. Si la API falla, dime el error.
-> **Validación:** comprueba tres cifras del CSV contra la URL con la skill comprobar-cifras.
+Parte 1, en el navegador: la URL del INE de la tabla de direcciones. Cambia `nult=4` por `nult=8` y comprueba tres valores en la tabla oficial.
 
-> Usa el servidor MCP ine para encontrar una tabla sobre [tema] para [territorio]. Dime su número y los filtros. Después descarga los datos con la API del INE, guárdalos en `datos/mi_tabla.csv` y explícame cada columna en una frase.
+> ¿Qué herramientas te da el servidor mi-mcp? Explícame cada una en una línea.
+
+> Usa mi-mcp: ¿qué facturas pendientes vencen próximamente y cuánto suman? Dime también la fecha de referencia y la regla que ha aplicado.
+
+Ahora cambia `"horizonte_dias": 7` por `30` en `mcp-propio/config.json`, guarda y repite **la misma** pregunta. Si responde de memoria: «vuelve a consultar mi-mcp».
+
+> En mcp-propio/config.json cambia "caso" a "[obra / rrhh / organizacion / comunicacion]". Explícame qué herramientas tendré y qué regla aplica cada una. No cambies nada más.
+
+(Después, reconecta mi-mcp.)
+
+> Usa mi-mcp (caso organizacion) para ver qué clientes tienen seguimientos esta semana y, con el servidor subvenciones, busca ayudas abiertas relacionadas con su sector. Prepara un informe de una página e indica, junto a cada dato, de qué fuente sale.
+
+> Usa mi-mcp (caso comunicacion): lee la guía de marca y las piezas con más interacciones, y redacta un borrador de publicación para LinkedIn sobre ayudas a la eficiencia energética usando el servidor subvenciones. No lo publiques: lo reviso yo.
+
+> Si mi-mcp no arranca: comprueba qué ejecutable de Python funciona en mi equipo y ajusta mi-mcp en .mcp.json y .vscode/mcp.json. Explícame el cambio antes de hacerlo.
 
 ## E4 · Webhook
 
@@ -63,7 +73,7 @@ Copia, cambia lo que va entre [corchetes] y pega en tu agente.
 
 ## E5 · Panel
 
-> Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [los datos de E3], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.
+> Lee config.json y scripts/actualizar.py y explícame en cinco líneas qué hacen. Después cambia config.json para que el panel muestre [una tabla del INE de mi interés; usa el servidor MCP ine para encontrarla], ejecuta el script y abre web/index.html. Si no hay Python en mi equipo, dímelo antes de hacer nada.
 
 ## E6 · Tu harness
 

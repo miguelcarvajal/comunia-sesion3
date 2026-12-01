@@ -3,23 +3,11 @@
   "descripcion": "Datos oficiales que se actualizan solos cada mañana.",
   "fuentes": [
     {
-      "id": "vivienda_valencia",
-      "nombre": "Precio de la vivienda en la Comunitat Valenciana: variación anual (%)",
-      "tabla_ine": "79563",
-      "filtros": ["70:9006", "345:16463", "3:74"],
-      "ultimos_periodos": 8
-    },
-    {
-      "id": "vivienda_nacional",
-      "nombre": "Precio de la vivienda en España: variación anual (%)",
-      "tabla_ine": "79563",
-      "filtros": ["349:16473", "345:16463", "3:74"],
+      "id": "paro_alicante",
+      "nombre": "Tasa de paro en la provincia de Alicante/Alacant (%)",
+      "tabla_ine": "65349",
+      "filtros": ["3:283910", "18:454", "115:4"],
       "ultimos_periodos": 8
     }
-  ],
-  "grafico": {
-    "titulo": "Precio de la vivienda: Comunitat Valenciana frente a España (variación anual, %)",
-    "fuentes": ["vivienda_valencia", "vivienda_nacional"],
-    "etiquetas": ["Comunitat Valenciana", "España"]
-  }
+  ]
 }
